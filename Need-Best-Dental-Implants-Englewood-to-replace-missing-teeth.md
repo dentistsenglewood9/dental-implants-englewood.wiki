@@ -1,5 +1,3 @@
-# Need Best Dental Implants Englewood to replace missing teeth
-
 A fantastic option to repair missing teeth is with dental implants.
 
 Our prosthodontists and periodontists at Englewood Dental Studio can help you create a strong smile that will last for years. Our dentists are dedicated to giving each patient individualised attention and creating treatment regimens that are suitable for that patient's particular requirements.
